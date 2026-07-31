@@ -61,6 +61,7 @@ Metis 仍是一个早期研究系统，并非对外部记忆机制的完整替�
 ```bash
 conda env create -f environment.yml
 conda activate metis
+python -m pip install --no-build-isolation causal-conv1d==1.6.0 flash-attn==2.7.3
 ```
 
 仓库中的环境文件是研究环境锁定文件，基于 Python 3.10、PyTorch 2.4.1 + CUDA 11.8、Transformers 5.4.0、DeepSpeed 和 Flash Linear Attention。CUDA 扩展可能需要根据具体硬件与平台进行调整。
